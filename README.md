@@ -42,6 +42,9 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=igorko555&show_icons=true&theme=tokyonight&hide_border=true&locale=en" alt="GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=igorko555&theme=tokyonight&hide_border=true&locale=en&layout=compact" alt="Top Languages" height="165" />
+  <img src="https://streak-stats.demolab.com?user=igorko555&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=igorko555&theme=tokyo-night&hide_border=true" alt="Activity Graph" width="100%" />
 </p>
